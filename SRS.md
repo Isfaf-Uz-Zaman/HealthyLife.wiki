@@ -106,82 +106,82 @@ The operating environment for the app Healthy Lifestyle is given below.
 *  Database: Firebase.
 *  Platform: JAVA, Android Studio, Firebase.
 
-2.4 Constraints 
-• We have to develop the application in JAVA language with the help of Android studio.
- 
-• The developed system must work in the Android studio. 
-• We have to finish the project within 1 or 2 months. 
+
+### 2.4 Constraints 
+*  We have to develop the application in JAVA language with the help of Android studio. 
+*  The developed system must work in the Android studio. 
+*  We have to finish the project within 1 or 2 months. 
 
  
 
-2.5 Assumptions 
-• Users can read and write in English. 
-• Users have devices that support Android Applications. 
-• Users have an internet connection. 
-• Users are familiar with operating and installing android apps.
-• Users have minimum Android version 4.0 or Up.
-Chapter 3 
-Requirements 
-3.1 Functional Requirements 
+### 2.5 Assumptions 
+*  Users can read and write in English. 
+*  Users have devices that support Android Applications. 
+*  Users have an internet connection. 
+*  Users are familiar with operating and installing android apps.
+*  Users have minimum Android version 4.0 or Up.
+## Chapter 3 
+### Requirements 
+### 3.1 Functional Requirements 
 
-1.	As a user
+**1.**	**As a user**
 I want to talk to a specialized doctor 
 so that I can take some advice.
-
-• Users can find their specialized doctors with categorized orders (ex. Medicine specialist, orthopedics specialist, neurologist, etc.).
-• Users can find their specific specialized doctors with names, addresses, and phone numbers.
-• If the user clicks on the phone number, then the system will open the phone dialer to call the doctor if the user needs it.
-• If the user clicks on the email, the system will open the email section to send an email to that specific doctor.
+#### Confirmation
+*  Users can find their specialized doctors with categorized orders (ex. Medicine specialist, orthopedics specialist, neurologist, etc.).
+*  Users can find their specific specialized doctors with names, addresses, and phone numbers.
+*  If the user clicks on the phone number, then the system will open the phone dialer to call the doctor if the user needs it.
+*  If the user clicks on the email, the system will open the email section to send an email to that specific doctor.
 
  
-    2. As a user
+**2.** **As a user**
         I want to set a reminder
         so that I never forget my important task. 
-	
+#### Confirmation
+* User has to go on the "Reminder" tab, located on the Home of the App.
+*  	 User can set a reminder for their works.
+*  	 User has to press the button to set the time and if it is a repeating reminder or not.
+*  	 User can set a label to remember the time that it is reminding them.
+*  	 Users can create or delete any reminder if they want.
 
-
-	• User has to go on the "Reminder" tab, located on the Home of the App.
-	• User can set a reminder for their works.
-	• User has to press the button to set the time and if it is a repeating reminder or not.
-	• User can set a label to remember the time that it is reminding them.
-	• Users can create or delete any reminder if they want.
-
-3. As a user 
+**3.** **As a user**
 I want a pedometer
 so that I can count my steps.
+#### Confirmation
+*  User can find out how many calories they burn.
+*  User can set a goal for how many steps he wants to walk.
+*  User can reset the step counter as he thinks it's enough for that day.
+*  After setting a goal, the Step counter will give him an alert message that his goal is successful if the user completes their goal.
 
-• User can find out how many calories they burn.
-• User can set a goal for how many steps he wants to walk.
-• User can reset the step counter as he thinks it's enough for that day.
-• After setting a goal, the Step counter will give him an alert message that his goal is successful if the user completes their goal.
-
-4. As a user 
+**4. ** **As a user **
 I want a diet chart so that I can follow daily guidelines.
-• User will provide personal details which will generate BMI index.
-• User will be able to change personal details and set a diet goal.
-• User will get a weekly diet chart based on the provided preferences.
-• User will know how many calories they are taking each day.
-• User will be notified when it's time for them to eat.
-• User will request a particular diet plan if they face any problem with the current plan.
+*  User will provide personal details which will generate BMI index.
+*  User will be able to change personal details and set a diet goal.
+*  User will get a weekly diet chart based on the provided preferences.
+*  User will know how many calories they are taking each day.
+*  User will be notified when it's time for them to eat.
+*  User will request a particular diet plan if they face any problem with the current plan.
 
-5. As a user 
+**5. ** **As a user**
 I want to buy the essential products from an online store 
 so that I can get the right product easily 
-• User can search for an item from the store.
-• User can keep the product in the cart and confirm order later.
-• User can buy bundle packs based on the diet chart.
-• User will not be able to order more than the stock limit.
-• User can get cash on delivery or online payment.
-• User can cancel the order.
-• User can reorder based on their previous order.
-• Users can become premium members for special discounts.
-• User can use coupon codes for discounts.
+#### Confirmation
+*  User can search for an item from the store.
+*  User can keep the product in the cart and confirm order later.
+*  User can buy bundle packs based on the diet chart.
+*  User will not be able to order more than the stock limit.
+*  User can get cash on delivery or online payment.
+*  User can cancel the order.
+*  User can reorder based on their previous order.
+*  Users can become premium members for special discounts.
+*  User can use coupon codes for discounts.
 
-6. As a user 
+**6.** **As a user**
 I want to join a gym so that I can do exercise.
-• User will be able to see the gyms nearby through a map.
-• User can get the opening and closing details of their nearby gyms.
-• User can request reservations daily basis in his nearby gym.
+#### Confirmation
+*  User will be able to see the gyms nearby through a map.
+*  User can get the opening and closing details of their nearby gyms.
+*  User can request reservations daily basis in his nearby gym.
 
 
 
@@ -189,43 +189,48 @@ I want to join a gym so that I can do exercise.
    
 
 
- 7. As a user
+**7.** **As a user**
+
          I want to have my account to get easily access
-●	Users can find easily log in option on "Home page"
-●	User can simply his/her account by username and password.
-●	User can find her/his saved recipes in account
-●	User can find the diet chart 
-●	User can share his/her thoughts of his/her healthy journey.
-●	User have his/her privacy protected.
+#### Confirmation
+	* Users can find easily log in option on "Home page"
+* 	User can simply his/her account by username and password.
+* 	User can find her/his saved recipes in account
+* 	User can find the diet chart 
+* 	User can share his/her thoughts of his/her healthy journey.
+* 	User have his/her privacy protected.
 
 
 
 
-8. As a user 
+**8.** **As a user**
 I want to save my recipes in my account
-●	User easily can log in his/her account 
-●	User can see different types of recipes 
-●	User can save his/her choice of recipes just by clicking the “save” button.
-●	User can see his/her save recipes in the saved recipe option.
+#### Confirmation
+	* User easily can log in his/her account 
+* 	User can see different types of recipes 
+* 	User can save his/her choice of recipes just by clicking the “save” button.
+* 	User can see his/her save recipes in the saved recipe option.
 
 
-9. As a user 
+**9.** **As a user**
 I want to have a doctor's appointment easily.
-●	User can get a doctor's appointment easily by searching what kind of doctor he/she needed.
-●	User have to fill up some information to get appointment
+#### Confirmation
+*       User can get a doctor's appointment easily by searching what kind of doctor he/she needed.
+* 	User have to fill up some information to get appointment
 
 
-10. As a user 
+**10.** **As a user**
 I want to exercise by watching exercise videos
-●	User can exercise by watching videos.
-●	User can find their specific exercise from the exercise videos tab.
+#### Confirmation
+*       User can exercise by watching videos.
+* 	User can find their specific exercise from the exercise videos tab.
 
-3.2 Non Functional Requirements 
-Performance Requirements: 
-•This App requires an android device.
-•The Android version must be Android 4.0 or Up.
-•Minimum 1GB of ram required for this application.
-• Response to any kind of interaction must take no longer than 3 seconds to appear on the screen. 
+### 3.2 Non Functional Requirements 
+####Performance Requirements: 
+* This App requires an android device.
+* The Android version must be Android 4.0 or Up.
+* Minimum 1GB of ram required for this application.
+*  Response to any kind of interaction must take no longer than 3 seconds to appear on the screen. 
 Security Requirements: 
 • 1. System will use a secure database system. 
 • 2. Normal users can just read or write information but they cannot edit or modify existing information without admin’s permission.
@@ -234,13 +239,13 @@ Security Requirements:
 
 
 
-Error Handling: 
+### Error Handling: 
 
-• 1. This App can handle errors which throw some exceptions without any data loss.
-Safety Requirements: 
-•System use must not cause any harm to humans.
-•System will not steal any private datas. 
+*  This App can handle errors which throw some exceptions without any data loss.
 
+### Safety Requirements: 
+* System use must not cause any harm to humans.
+* System will not steal any private datas.
 
 
 
