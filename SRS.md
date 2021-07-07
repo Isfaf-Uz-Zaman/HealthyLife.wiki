@@ -41,29 +41,22 @@ The "Healthy Lifestyle app" is arranged in a way that people can easily use this
 * 	Easily can find different healthy cooking recipes.
 * 	Users can utilize their phones for their daily exercises.
 ### 1.2 Intended Audience 
-	* Developers 
+* 	Developers 
 * 	Project Testers 
 * 	Marketing Department 
 * 	Health department
 
+
 ### 1.3 Intended Use 
-●	 Developers: 
-Developers can easily use this SRS to understand the project for which part they should focus more on which features they wanted to add or where they can improve or upgrade. 
+* 	**Developers:** <br/> Developers can easily use this SRS to understand the project for which part they should focus more on which features they wanted to add or where they can improve or upgrade.  
+* 	**Project Testers:** <br/> Project testers can use this SRS to test the software as per requirements. This will make the testing more organized as SRS testers can quickly understand where to look and what error or bug they should be looking for.
+* 	**Marketing Department:** <br/> The marketing department can use this SRS to promote their business and how things can be beneficial for their customers or clients.
+* 	**Health department:** <br/> The health department can use this SRS to focus on what they can provide to more people in real life.
 
+### 1.4 Product Scope  
 
-
-●	Project Testers: 
-Project testers can use this SRS to test the software as per requirements. This will make the testing more organized as SRS testers can quickly understand where to look and what error or bug they should be looking for.
-●	Marketing Department: 
-The marketing department can use this SRS to promote their business and how things can be beneficial for their customers or clients.
-
-●	Health Department:
-The health department can use this SRS to focus on what they can provide to more people in real life.
-
-1.4 Product Scope  
-
-This Android application is for the people who have been less productive during the pandemic and became obese and want to improve their health by specialized doctors' diet charts. This is an entirely new application that we will build from scratch, which will contain some features and ease up the patient's diets routine to maintain a good healthy life. 
-Benefits of this web application: 
+This Android application is for the people who have been less productive during the pandemic and became obese and want to improve their health by specialized doctors' diet charts. This is an entirely new application that we will build from scratch, which will contain some features and ease up the patient's diets routine to maintain a good healthy life.
+<br/> **Benefits of this web application:**
  
 1. Users can Call or contact any doctor they want.
 2. Users can find specialized doctors.
@@ -78,7 +71,7 @@ Benefits of this web application:
 
 
 
-The objective of our mobile  application is to: 
+**The objective of our mobile  application is to:** 
 1. Make people understand how changing food habits can avoid future diseases.
 2. Help those people who are suffering from overweight-related problems.
 Goals: 
@@ -90,28 +83,28 @@ Goals:
  2. For internet problems, users might not find their nearby gyms.
 3. For unstable internet connection, users will face buffering during the exercise videos.
  
-Chapter 2 
-Overall Description 
+## Chapter 2
+### Overall Description 
 We will build an android based application that will be very useful for all types of people who want to maintain a healthy lifestyle. It would be more beneficial for those suffering from overweight-related problems like fatty liver, diabetes, or even blood pressure problems. To gain better health, the user won't have to consume any medicine. All they have to do is to follow this application to change their daily lifestyle. This is ultimately a new product, and we are going to build it from scratch. 
 
 
 
 
-2.1 User Classes and Characteristics 
+### 2.1 User Classes and Characteristics 
 This android based application helps overweight patients or also those who want to live a healthy life without any medicine by changing their lifestyle. The user will get a proper diet plan, recipes, and proper guidelines from this application. This application is user-friendly, so anyone can use this application for an emergency if they need to talk to the doctor. 
-• The user can be an overweight person. 
-• The user can be a person who has diabetes. 
-• A user can be a person who needs a proper diet plan. 
-• Users can buy essentials online.
-2.2 User Needs 
+*  The user can be an overweight person. 
+*  The user can be a person who has diabetes. 
+*  A user can be a person who needs a proper diet plan. 
+*  Users can buy essentials online.
+### 2.2 User Needs 
 The users will be using this application for their daily style. Usually, people don't get any diet plan from doctors unless they get sick, like diabetics or blood pressure. This application will help avoid any future sickness and avoid any regular medicine in their life. If they need to buy the food items, they will buy them from the store in the application. The products will be delivered to the user's desired address. With the help of this application, the user can watch exercise videos that will motivate them to do the exercise correctly. The user can set their reminder and schedule their activity. If the user wants, they can have an online consultation with a doctor through live chat. 
 
 
-2.3 Operating Environment 
+### 2.3 Operating Environment 
 The operating environment for the app Healthy Lifestyle is given below. 
-• Operating system: Any Android OS which supports android apps can run this App. 
-• Database: Firebase.
-• Platform: JAVA, Android Studio, Firebase.
+*  Operating system: Any Android OS which supports android apps can run this App.
+*  Database: Firebase.
+*  Platform: JAVA, Android Studio, Firebase.
 
 2.4 Constraints 
 • We have to develop the application in JAVA language with the help of Android studio.
