@@ -153,7 +153,7 @@ so that I can count my steps.
 *  User can reset the step counter as he thinks it's enough for that day.
 *  After setting a goal, the Step counter will give him an alert message that his goal is successful if the user completes their goal.
 
-**4. ** **As a user **
+**4.** **As a user** 
 I want a diet chart so that I can follow daily guidelines.
 *  User will provide personal details which will generate BMI index.
 *  User will be able to change personal details and set a diet goal.
@@ -162,7 +162,7 @@ I want a diet chart so that I can follow daily guidelines.
 *  User will be notified when it's time for them to eat.
 *  User will request a particular diet plan if they face any problem with the current plan.
 
-**5. ** **As a user**
+**5.** **As a user**
 I want to buy the essential products from an online store 
 so that I can get the right product easily 
 #### Confirmation
@@ -190,10 +190,9 @@ I want to join a gym so that I can do exercise.
 
 
 **7.** **As a user**
-
          I want to have my account to get easily access
 #### Confirmation
-	* Users can find easily log in option on "Home page"
+*	Users can find easily log in option on "Home page"
 * 	User can simply his/her account by username and password.
 * 	User can find her/his saved recipes in account
 * 	User can find the diet chart 
@@ -206,7 +205,7 @@ I want to join a gym so that I can do exercise.
 **8.** **As a user**
 I want to save my recipes in my account
 #### Confirmation
-	* User easily can log in his/her account 
+*	User easily can log in his/her account 
 * 	User can see different types of recipes 
 * 	User can save his/her choice of recipes just by clicking the “save” button.
 * 	User can see his/her save recipes in the saved recipe option.
@@ -215,23 +214,23 @@ I want to save my recipes in my account
 **9.** **As a user**
 I want to have a doctor's appointment easily.
 #### Confirmation
-*       User can get a doctor's appointment easily by searching what kind of doctor he/she needed.
+*	User can get a doctor's appointment easily by searching what kind of doctor he/she needed.
 * 	User have to fill up some information to get appointment
 
 
 **10.** **As a user**
 I want to exercise by watching exercise videos
 #### Confirmation
-*       User can exercise by watching videos.
+*	User can exercise by watching videos.
 * 	User can find their specific exercise from the exercise videos tab.
 
 ### 3.2 Non Functional Requirements 
-####Performance Requirements: 
+#### Performance Requirements: 
 * This App requires an android device.
 * The Android version must be Android 4.0 or Up.
 * Minimum 1GB of ram required for this application.
 *  Response to any kind of interaction must take no longer than 3 seconds to appear on the screen. 
-Security Requirements: 
+#### Security Requirements: 
 • 1. System will use a secure database system. 
 • 2. Normal users can just read or write information but they cannot edit or modify existing information without admin’s permission.
 
