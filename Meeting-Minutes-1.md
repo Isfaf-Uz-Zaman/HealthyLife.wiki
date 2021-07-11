@@ -15,8 +15,25 @@
 *	Research about at least two coding standards.
 *	came up with at least one Documentation Tool (two if possible) <br/>
 
-
-Action	Allocated team member(s)	deadline
-Research Coding Standards 	MN, GS	13/07/2021
-Documentation Tool	IZ, TN	13/07/2021
-
+<table role="table">
+<thead>
+<tr>
+<th align="center">Action</th>
+<th align="center">Allocated team member(s)</th>
+<th align="center">deadline</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Research Coding Standards</td>
+<td align="center">MN, GS</td>
+<td align="center">13/07/2021</td>
+</tr>
+<tr>
+<td align="center">Documentation Tool</td>
+<td align="center">IZ, TN</td>
+<td align="center">13/07/2021</td>
+</tr>
+</tbody>
+</table>
+	
