@@ -4,7 +4,7 @@ Variable names should be in Camel Casing convention. <br/> <br/>
  **Example:**
  <br/>
 listOfValues <br/> <br/>
-for Boolean type variables start with “is”. (if it’s not necessary then you can use a general naming convention). <br/> <br/>
+For Boolean type variables start with “is”. (if it’s not necessary then you can use a general naming convention). <br/> <br/>
 **Example:**
  <br/> 
 isUser = True 
