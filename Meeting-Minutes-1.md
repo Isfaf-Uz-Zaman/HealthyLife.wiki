@@ -27,12 +27,12 @@
 <tr>
 <td align="center">Research Coding Standards</td>
 <td align="center">MN, GS</td>
-<td align="center">13/07/2021</td>
+<td align="center">12/07/2021</td>
 </tr>
 <tr>
 <td align="center">Documentation Tool</td>
 <td align="center">IZ, TN</td>
-<td align="center">13/07/2021</td>
+<td align="center">12/07/2021</td>
 </tr>
 </tbody>
 </table>
