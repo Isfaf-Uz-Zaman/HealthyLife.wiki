@@ -29,17 +29,17 @@
 <tr>
 <td align="center">Use case diagram</td>
 <td align="center">MN, GS, IZ, TN</td>
-<td align="center">27/07/2021</td>
+<td align="center">04/08/2021</td>
 </tr>
 <tr>
 <td align="center">Use case details</td>
 <td align="center">MN, GS, IZ, TN</td>
-<td align="center">27/07/2021</td>
+<td align="center">04/08/2021</td>
 </tr>
 <tr>
 <td align="center">User Interface Template</td>
 <td align="center">IZ, TN, MN, GS</td>
-<td align="center">27/07/2021</td>
+<td align="center">04/08/2021</td>
 </tr>
 
 </tbody>
