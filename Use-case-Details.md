@@ -124,18 +124,18 @@
 ﻿
 ## Title: Create Account 
 #### Scenario: 
-• User needs to click on sign up <br/>
+* User needs to click on sign up <br/>
 * User needs to enter email address and password easily. <br/>
 #### Exception:
-• Too many servers request may stop the server. <br/>
-• Too many users in a server at the same time can slow the system. <br/>
-• Providing wrong email address will not complete create account process. <br/>
+* Too many servers request may stop the server. <br/>
+* Too many users in a server at the same time can slow the system. <br/>
+* Providing wrong email address will not complete create account process. <br/>
 #### Precondition:
-• User must have worked internet connection. <br/>
-• User must have valid email address. <br/>
-• User must have basic knowledge of English. <br/> 
+* User must have worked internet connection. <br/>
+* User must have valid email address. <br/>
+* User must have basic knowledge of English. <br/> 
 #### Postcondition: 
-• User input a valid email. <br/>
+* User input a valid email. <br/>
 * User can regain his/her account by using “forget password” process. <br/>
 
 ﻿
