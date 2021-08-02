@@ -102,3 +102,57 @@
 •	User input a valid email. <br/>
 •	User can regain his/her account by using “forget password” process. <br/>
 
+## Title: Doctor Appointment
+#### Scenario :
+•	User needs to click on make a doctor appointment. <br/>
+
+#### Exception:
+•	Too many servers request may stop the server. <br/>
+•	Too many users in a server at the same time can slow the system. <br/>
+•	Providing wrong email address will not complete create account process. <br/>
+
+#### Precondition:
+•	User must have worked internet connection. <br/>
+•	User must have valid email address. <br/>
+•	User must have basic knowledge of English. <br/>
+
+#### Postcondition:
+•	User input a valid email. <br/>
+•	User can regain his/her account by using “forget password” process. <br/>
+
+﻿
+## Title: Create Account 
+#### Scenario: 
+• User needs to click on sign up <br/>
+* User needs to enter email address and password easily. <br/>
+#### Exception:
+• Too many servers request may stop the server. <br/>
+• Too many users in a server at the same time can slow the system. <br/>
+• Providing wrong email address will not complete create account process. <br/>
+#### Precondition:
+• User must have worked internet connection. <br/>
+• User must have valid email address. <br/>
+• User must have basic knowledge of English. <br/> 
+#### Postcondition: 
+• User input a valid email. <br/>
+* User can regain his/her account by using “forget password” process. <br/>
+
+﻿
+## Title: Save desired recipes 
+#### Scenario:
+• User needs to log in her/his account and go to recipe section. <br/>
+• User needs to click for new recipes. <br/>
+• User can select vegan and non-vegan option. <br/>
+• User can see recipe title and there will be save option. <br/>
+• User needs to check that saved recipe(s) on saved option. <br/>
+#### Exception:
+• User input invalid. <br/>
+• Too many servers request may stop the server. <br/>
+• Too many users in a server at the same time can slow the system. <br/>
+• Providing wrong email address will not complete create account process. <br/>
+#### Precondition:
+• User must have worked internet connection. <br/>
+• User must have valid email address. <br/>
+• User must have basic knowledge of English. <br/>
+#### Postcondition:
+• User only saved certain recipes. <br/>
