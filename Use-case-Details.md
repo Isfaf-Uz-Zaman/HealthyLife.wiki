@@ -12,7 +12,7 @@
 3.	User have to know English to operate this feature.
 #### Post condition:
 1.	User can successfully contact with doctor.
-2.	Exception: System calling error.
+2.	**Exception:** System calling error.
 
 ## Title: Set a Reminder
 #### Actor: User
@@ -27,7 +27,7 @@
 #### Post condition:
 1.	Successfully adding the reminder it will give an alarm to user.
 2.	When its alarming user can see the label, which is added when the reminder added.
-3.	Exception: There won’t be any alarm if the phone is silent.
+3.	**Exception:** There won’t be any alarm if the phone is silent.
 
 ## Title: Count walking Steps
 #### Actor: User
@@ -39,7 +39,7 @@
 3.	User have the knowledge of the distance of walking.
 #### Post condition:
 1.	By completing the goal the step counter will show the result to user.
-2.	Exception: there won’t be any step counting if the user didn’t walk or run.
+2.	**Exception:** there won’t be any step counting if the user didn’t walk or run.
 
 ## Title: Find a Diet Plan
 #### Actor: User
@@ -56,10 +56,12 @@
 1.	Users must have working internet connection.
 2.	Users must have basic knowledge of English.
 3.	Users should be familiar with mobile application.
+4.	User Input of height should be in feet.
+5.	User Input of weight should be in KG.
 #### Post condition:
-1.	User Input of height should be in feet.
-2.	User Input of height should be in KG.
 
+1. By completing BMI calculation user will get a specific diet chart.
+2.	**Exception:** User won’t be able to get a perfect diet chart if BMI is not calculated properly.
 
 
 ## Title: Purchase from Diet store
@@ -81,8 +83,7 @@
 4.	Users should be familiar with online purchasing.
 #### Post condition:
 1.	User Input a valid email and phone number.
-2.	User Input of height should be in KG.
-3.	User will not be able to cancel order after confirmation.
+2.	User will not be able to cancel order after confirmation.
 
 ## Title: Physical Exercise 
 #### Scenario :
