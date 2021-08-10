@@ -9,5 +9,5 @@
  
 ### General Items 
 ============= 
-* Each member will create their selected features Database Schema.
+* Each member will create Database Schema for their selected features.
 * Allocate two members to design homepage in Android Studio.
