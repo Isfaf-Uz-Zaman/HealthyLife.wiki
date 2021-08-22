@@ -32,8 +32,13 @@
 </tr>
 <tr>
 <td align="center">App HomePage Coding</td>
-<td align="center">IZ, TN</td>
+<td align="center">IZ</td>
 <td align="center">10/08/2021</td>
+</tr>
+<tr>
+<td align="center">Research Unit testing tool</td>
+<td align="center">TN</td>
+<td align="center">22/08/2021</td>
 </tr>
 </tbody>
 </table>
